@@ -1,0 +1,61 @@
+{
+ "score": {
+  "truth_items": 8,
+  "detected": 8,
+  "false_positives": [],
+  "missed": [],
+  "direction_correct": 8,
+  "precision": 1.0,
+  "recall": 1.0,
+  "opex_classification_accuracy": 1.0
+ },
+ "gate": {
+  "invented_number": {
+   "source": "template_fallback",
+   "grounded": true,
+   "issues": [
+    "attempt 1: ungrounded numbers ['$250K']",
+    "attempt 2: ungrounded numbers ['$250K']"
+   ]
+  },
+  "faithful_copy": {
+   "source": "llm",
+   "grounded": true,
+   "issues": []
+  },
+  "api_error": {
+   "source": "template_fallback",
+   "grounded": true,
+   "issues": [
+    "attempt 1: LLM error RuntimeError",
+    "attempt 2: LLM error RuntimeError"
+   ]
+  }
+ },
+ "grounded_all": true,
+ "sources": [
+  "template"
+ ],
+ "bridge_month": {
+  "budget_gp": 4666120.0,
+  "volume": 13933.83,
+  "mix": 4338.82,
+  "price": -74254.99,
+  "cost": -81464.99,
+  "actual_gp": 4528672.67,
+  "check": -0.0,
+  "budget_rev": 12213320.0,
+  "actual_rev": 12098681.94
+ },
+ "bridge_ytd": {
+  "budget_gp": 44020000.0,
+  "volume": -57170.61,
+  "mix": -4442.71,
+  "price": -247703.82,
+  "cost": -329534.88,
+  "actual_gp": 43381147.99,
+  "check": 0.0,
+  "budget_rev": 115220000.0,
+  "actual_rev": 114646052.21
+ }
+}
